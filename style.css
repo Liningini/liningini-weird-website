@@ -1,0 +1,41 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 15px 30px;
+    border: none;
+    background-color: #ff6b6b;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #ff8787;
+}
+
+p {
+    margin-top: 25px;
+    font-size: 1.2rem;
+    color: #333;
+    min-height: 1.5em;
+    transition: opacity 0.3s ease;
+}
